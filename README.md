@@ -1,67 +1,70 @@
-# Hi, I'm Norah Aldhuwayhi 👋
+# Norah Aldhuwayhi
 
-### Software Engineer | Co-Founder of MassarLab
+Software Engineer | Co-Founder of MassarLab
 
-## 👩‍💻 About Me
+## About
 
-I'm a Software Engineering graduate from Jouf University with Second-Class Honors and a Co-Founder of MassarLab.
+Software Engineering graduate from Jouf University (2025) with Second-Class Honors. Currently working as a Co-Founder and Software Engineer at MassarLab, with experience in web application development, system design, and database management.
 
-I'm passionate about web development, software architecture, database systems, and building practical digital solutions.
+## Technical Skills
 
-- 🚀 Co-Founder & Software Engineer at MassarLab
-- 🎓 Bachelor's Degree in Software Engineering
-- 💡 Interested in innovative software solutions
-- 📍 Based in Saudi Arabia
-- 🌱 Committed to continuous learning
+### Programming & Technologies
 
-## 💻 Technical Skills
-
-### Programming Languages & Technologies
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ### Software Engineering
 
-- Software Architecture & System Design
+- Software Architecture and System Design
 - Web Application Development
-- Database Design & Management
-- Software Testing & Quality Assurance
+- Database Design and Management
+- Software Testing and Quality Assurance
 - UI/UX Design
-- Algorithm Design & Analysis
+- Algorithm Design and Analysis
 - Software Project Management
 
 ### Additional Knowledge
 
-- Artificial Intelligence
-- Cybersecurity
-- Data Analytics
-- Internet of Things (IoT)
+Artificial Intelligence, Cybersecurity, Data Analytics, and IoT.
 
-## 🚀 Professional Experience
+## Experience
 
-### MassarLab | Co-Founder & Software Engineer
-
+**MassarLab — Co-Founder & Software Engineer**  
 2026 – Present
 
-- Developing a bilingual platform for founders and startup teams.
-- Building business-model and financial-analysis modules.
-- Implementing database functionality, user roles, and permissions.
-- Developing team collaboration and evidence-tracking features.
+- Developing a bilingual web platform for founders and startup teams.
+- Developing business modeling and financial analysis modules.
+- Implementing database functionality, user roles, and access permissions.
+- Building team collaboration and evidence-tracking features.
 
-## 📜 Certifications & Training
+**Emarah of Al-Jouf Region — Intern**  
+June 2025 – August 2025
 
-- Data Analytics Essentials — Cisco
-- Ethical Hacker — Cisco
-- HTML & CSS Essentials — Cisco
+- Assisted with digital transactions, data organization, and document management.
+
+## Professional Training
+
+- Data Analytics Essentials — Cisco Networking Academy
+- Ethical Hacker — Cisco Networking Academy
+- HTML & CSS Essentials — Cisco Networking Academy
 - Database Foundation — Oracle Academy
-- Linux Essentials — Cisco
+- Linux Essentials — Cisco Networking Academy
 - Software Architecture for IoT — EIT Digital
 
-## 📫 Connect with Me
+## Education
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:norahaldhwayhi@gmail.com)
+**B.Sc. in Software Engineering**  
+Jouf University, 2025  
+Second-Class Honors
+
+## Professional Membership
+
+Saudi Council of Engineers — Software Engineering Specialist
+
+## Contact
+
+[Email](mailto:norahaldhwayhi@gmail.com)
